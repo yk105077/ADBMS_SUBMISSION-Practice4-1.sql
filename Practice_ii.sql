@@ -48,7 +48,7 @@ GRANT SELECT ON Courses TO viewer_user;
 
 
 -- Optional: Create the user (if not exists)
-CREATE USER viewer_user IDENTIFIED BY 'DHRUV123';  -- MySQL
+CREATE USER viewer_user IDENTIFIED BY 'RUDRA123';  -- MySQL
 -- or
-CREATE USER viewer_user WITH PASSWORD 'DHRUV123';  -- PostgreSQL
+CREATE USER viewer_user WITH PASSWORD 'RUDRA123';  -- PostgreSQL
 
